@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Sushil Gaihre — Computer Science student interested in cybersecurity, ethical hacking, Linux systems and software development.">
+<title>Sushil Gaihre | Computer Science Student</title>
+<style>
+:root{--bg:#0b1220;--panel:#111c2e;--panel2:#142238;--text:#edf3fb;--muted:#a8b6c9;--accent:#50d6c6;--accent2:#6aa8ff;--line:rgba(255,255,255,.1);--max:1120px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.65}a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 40px));margin:auto}
+header{position:sticky;top:0;z-index:10;background:rgba(11,18,32,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:800;letter-spacing:.3px;font-size:1.08rem}.brand span{color:var(--accent)}nav{display:flex;gap:28px;color:var(--muted);font-size:.92rem}nav a:hover{color:var(--accent)}.menu{display:none;background:none;border:1px solid var(--line);color:var(--text);padding:8px 12px;border-radius:9px}
+.hero{padding:100px 0 90px;position:relative;overflow:hidden}.hero:before{content:"";position:absolute;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(80,214,198,.13),transparent 68%);right:-100px;top:-180px;pointer-events:none}.hero-grid{display:grid;grid-template-columns:1.35fr .65fr;gap:65px;align-items:center;position:relative}.eyebrow{color:var(--accent);font-weight:700;text-transform:uppercase;letter-spacing:2px;font-size:.78rem}.hero h1{font-size:clamp(2.8rem,6vw,5.1rem);line-height:1.05;letter-spacing:-2.5px;margin:18px 0}.hero h1 span{color:var(--accent)}.hero p{color:var(--muted);font-size:1.12rem;max-width:650px;margin:0 0 30px}.actions{display:flex;gap:14px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 20px;border-radius:10px;font-weight:700;border:1px solid var(--line);transition:.2s}.btn.primary{background:var(--accent);color:#07131d;border-color:var(--accent)}.btn:hover{transform:translateY(-2px)}.btn.secondary:hover{border-color:var(--accent);color:var(--accent)}
+.profile-card{background:linear-gradient(145deg,#172a40,#101a2b);border:1px solid var(--line);border-radius:24px;padding:28px;box-shadow:0 24px 70px rgba(0,0,0,.25)}.avatar{width:118px;height:118px;border-radius:28px;background:linear-gradient(135deg,var(--accent),var(--accent2));display:grid;place-items:center;color:#07131d;font-size:2.6rem;font-weight:900;margin-bottom:22px}.profile-card h2{margin:0 0 4px;font-size:1.35rem}.profile-card .sub{color:var(--muted);font-size:.92rem}.profile-meta{border-top:1px solid var(--line);margin-top:22px;padding-top:18px;display:grid;gap:12px;color:var(--muted);font-size:.9rem}.profile-meta strong{color:var(--text);font-weight:600}
+section{padding:78px 0}.section-head{margin-bottom:32px}.section-head .eyebrow{margin-bottom:8px}.section-head h2{font-size:clamp(2rem,4vw,2.8rem);letter-spacing:-1px;margin:0}.section-head p{color:var(--muted);max-width:650px;margin:10px 0 0}.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:28px}.card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:28px}.card p{color:var(--muted);margin:0}.facts{display:grid;grid-template-columns:1fr 1fr;gap:14px}.fact{padding:18px;background:var(--panel2);border:1px solid var(--line);border-radius:14px}.fact strong{display:block;color:var(--accent);font-size:1.08rem;margin-bottom:3px}.fact span{font-size:.88rem;color:var(--muted)}
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.skill-card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:23px}.skill-icon{width:42px;height:42px;border-radius:12px;background:rgba(80,214,198,.12);color:var(--accent);display:grid;place-items:center;font-size:1.25rem;margin-bottom:16px}.skill-card h3{margin:0 0 8px;font-size:1.08rem}.skill-card p{margin:0;color:var(--muted);font-size:.92rem}.tags{display:flex;gap:9px;flex-wrap:wrap;margin-top:22px}.tag{border:1px solid var(--line);background:var(--panel2);padding:7px 12px;border-radius:999px;color:#c6d4e5;font-size:.84rem}
+.project{display:grid;grid-template-columns:.42fr 1fr;gap:26px;align-items:start;background:linear-gradient(120deg,#14253a,#101a2a);border:1px solid var(--line);border-radius:20px;padding:30px}.project-mark{min-height:170px;border-radius:15px;background:linear-gradient(135deg,rgba(80,214,198,.2),rgba(106,168,255,.16));display:grid;place-items:center;font-size:3.4rem;color:var(--accent)}.project h3{margin:2px 0 10px;font-size:1.45rem}.project p{color:var(--muted);margin:0}.project .label{color:var(--accent);font-size:.78rem;font-weight:800;letter-spacing:1.5px;text-transform:uppercase}
+.goal{display:grid;grid-template-columns:1fr 1fr;gap:24px}.goal .card h3{margin:0 0 10px}.goal .card p{color:var(--muted)}.quote{border-left:3px solid var(--accent);padding:5px 0 5px 20px;color:#dce8f5;font-size:1.15rem}
+footer{border-top:1px solid var(--line);padding:30px 0;color:var(--muted);font-size:.9rem}.footer-inner{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media(max-width:800px){.hero-grid,.about-grid,.goal{grid-template-columns:1fr}.hero{padding:72px 0}.profile-card{max-width:440px}.skills{grid-template-columns:1fr 1fr}.project{grid-template-columns:1fr}.project-mark{min-height:130px}}
+@media(max-width:560px){.wrap{width:min(var(--max),calc(100% - 28px))}.nav{height:66px}nav{display:none;position:absolute;top:66px;left:0;right:0;background:#0e1929;padding:18px 22px;flex-direction:column;gap:14px;border-bottom:1px solid var(--line)}nav.open{display:flex}.menu{display:block}.hero h1{letter-spacing:-1.5px}.skills{grid-template-columns:1fr}.facts{grid-template-columns:1fr 1fr}.card{padding:22px}section{padding:60px 0}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#home">SUSHIL<span>.</span></a>
+    <nav id="navLinks"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#goals">Career Goals</a></nav>
+    <button class="menu" id="menuBtn" aria-label="Toggle navigation">Menu</button>
+  </div>
+</header>
+<main>
+  <section class="hero" id="home">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow">Computer Science Student · Nepal</div>
+        <h1>Hello, I'm<br><span>Sushil Gaihre.</span></h1>
+        <p>I’m a Computer Science student passionate about cybersecurity, ethical hacking, Linux systems and building useful software. I enjoy turning curiosity into practical technical skills.</p>
+        <div class="actions"><a class="btn primary" href="#about">Explore my profile</a><a class="btn secondary" href="#projects">View my project</a></div>
+      </div>
+      <aside class="profile-card">
+        <div class="avatar" aria-label="SG initials">SG</div>
+        <h2>Sushil Gaihre</h2>
+        <div class="sub">Aspiring Cybersecurity Professional</div>
+        <div class="profile-meta">
+          <div>⌖ &nbsp; <strong>Based in</strong> Nepal</div>
+          <div>◎ &nbsp; <strong>Focus</strong> Cybersecurity & IT</div>
+          <div>↗ &nbsp; <strong>Mindset</strong> Learn · Build · Improve</div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow">A little introduction</div><h2>About me</h2><p>Curious by nature. Motivated by technology. Focused on continuous learning.</p></div>
+      <div class="about-grid">
+        <div class="card"><p>My name is <strong>Sushil Gaihre</strong>, and I am from Nepal. I am studying Computer Science and have a strong interest in Information Technology, especially cybersecurity, ethical hacking, Linux systems and software development.<br><br>I enjoy exploring new technologies, developing hands-on skills and understanding how digital systems work. Through academic assignments and group projects, I have gained experience preparing technical reports, working with development tools and collaborating to solve problems.<br><br>I believe that consistent learning, practical experience and curiosity are essential for growing in the IT field.</p></div>
+        <div class="facts">
+          <div class="fact"><strong>Cybersecurity</strong><span>Learning security concepts and practices</span></div>
+          <div class="fact"><strong>Linux</strong><span>Exploring Linux environments and tools</span></div>
+          <div class="fact"><strong>Development</strong><span>Building and understanding software</span></div>
+          <div class="fact"><strong>Teamwork</strong><span>Collaborating on academic projects</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow">What I’m learning</div><h2>Technical interests & tools</h2><p>Tools and areas I have explored through coursework and personal learning.</p></div>
+      <div class="skills">
+        <article class="skill-card"><div class="skill-icon">⌘</div><h3>Cybersecurity</h3><p>Interested in network security, information security, ethical hacking and security awareness.</p></article>
+        <article class="skill-card"><div class="skill-icon">▣</div><h3>Linux Systems</h3><p>Exploring Kali Linux, command-line workflows, virtual machines and system environments.</p></article>
+        <article class="skill-card"><div class="skill-icon">⌨</div><h3>Web & Software</h3><p>Learning web technologies and working with local development environments.</p></article>
+      </div>
+      <div class="tags"><span class="tag">Kali Linux</span><span class="tag">VMware</span><span class="tag">WordPress</span><span class="tag">XAMPP</span><span class="tag">Microsoft Office</span><span class="tag">Software Development</span></div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow">Selected academic work</div><h2>Project experience</h2><p>Working with others has helped me connect classroom learning with practical outcomes.</p></div>
+      <article class="project">
+        <div class="project-mark">◈</div>
+        <div><div class="label">Group project · Team Tech-Yeti</div><h3>Zero Incident Safety Simulator (ZISS)</h3><p>A web-based interactive health and safety training concept designed to help warehouse employees recognise workplace hazards. The project included interactive 360-degree environments, hazard-perception activities, quizzes and performance feedback. My academic work around the project helped me develop experience with teamwork, documentation, software development activities and application security considerations.</p><div class="tags"><span class="tag">Software Development</span><span class="tag">Team Collaboration</span><span class="tag">Application Security</span><span class="tag">Technical Documentation</span></div></div>
+      </article>
+    </div>
+  </section>
+
+  <section id="goals">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow">Where I’m heading</div><h2>Career goals</h2></div>
+      <div class="goal">
+        <div class="card"><h3>My ambition</h3><p>My future goal is to become a skilled cybersecurity professional. I want to strengthen my understanding of ethical hacking, network security and information security, while developing the practical judgement needed to help protect systems and data.</p></div>
+        <div class="card"><div class="quote">“Keep learning, keep practising, and use technology responsibly to make a positive impact.”</div></div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap footer-inner"><span>© <span id="year"></span> Sushil Gaihre</span><span>Designed as a personal student portfolio · Nepal</span></div></footer>
+<script>
+const menuBtn=document.getElementById('menuBtn'),nav=document.getElementById('navLinks');
+menuBtn.addEventListener('click',()=>nav.classList.toggle('open'));
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
+document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
